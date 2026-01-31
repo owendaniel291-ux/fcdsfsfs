@@ -1,0 +1,11 @@
+# Game path
+path=C:\Users\owend\Downloads\Fortnite 12.41
+# Backend IP in format http(s)://ip:port
+backend=26.66.48.213:3551
+# Gameserver path
+gameserver=C:\Users\owend\Downloads\Erbium-main (1)\Erbium-main\x64\Release\Erbium.dll
+# Gameserver account email
+email=jouer1@gmail.com
+# Gameserver account password
+password=jouer1@gmail.com
+
